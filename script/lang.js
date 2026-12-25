@@ -1,5 +1,8 @@
-if (!sessionStorage.getItem('lang') && !navigator.language.startsWith('ja')) {
+if (!sessionStorage.getItem('lang')) {
   sessionStorage.setItem('lang', '1');
-  location.href = '/ja-jp/';
-  location.href = '/us-en/';
+  if (navigator.language.startsWith('ja')) {
+    location.href = '/ja-jp/';
+  } else {
+    location.href = '/us-en/';
+  }
 }
