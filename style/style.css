@@ -11,3 +11,20 @@
 body {
   font-family: "Keifont", "Hiragino Maru Gothic ProN", sans-serif;
 }
+
+.openforge-logo{
+  display:block;
+  width:min(520px,80vw);
+  max-height:60vh;
+  height:auto;
+  object-fit:contain;
+  margin:24px auto;
+}
+
+.openforge-hero{
+  display:block;
+  width:100%;
+  max-height:70vh;
+  object-fit:contain;
+  background:#141824;
+}
